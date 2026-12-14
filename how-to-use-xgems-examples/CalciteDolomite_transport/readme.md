@@ -6,6 +6,7 @@ The setting is a porous column of crushed calcite that receives a steady inflow 
 
 # References
 V. J. Azad, C. Li, C. Verba, J.H. Ideker, and O. Burkan Isgor (2016). A COMSOL–GEMS interface for modeling coupled reactive-transport geochemical processes. Computers & Geosciences, 92:79–89, July 2016. ISSN 0098-3004. doi:10.1016/j.cageo.2016.04.002. URL https://www.sciencedirect.com/science/article/pii/S0098300416300942
+
 G. Kosakowski and N. Watanabe (2014) OpenGeoSys-Gem: a numerical tool for calculating geochemical and porosity changes in saturated and partially saturated media Phys. Chem. Earth, Parts A/B/C, 70 (2014), pp. 138-149
 
  
