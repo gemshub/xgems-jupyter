@@ -1,37 +1,11 @@
 # This example requires the pycte interface installed 
 
-Using this Jupyter Lab Notebooks and Binder you will have all required libraries/packages. This is just a demo and the work will be lost once you close your browser.
+Reactive transport involves the coupled movement of dissolved chemical species through porous media via advection and dispersion, alongside geochemical reactions such as mineral dissolution, precipitation, and aqueous speciation. These reactions continuously alter the chemical composition of the fluid and solid phases, while changes in fluid chemistry and mineralogy, in turn, influence subsequent transport and reaction processes.
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/gemshub/xgems-jupyter/main?urlpath=lab/tree/how-to-use-xgems-examples.ipynb)  
+The setting is a porous column of crushed calcite that receives a steady inflow of dilute magnesium chloride solution; because this water is undersaturated with respect to calcite, the mineral dissolves at the advancing front and releases calcium and carbonate into the pore water. Where those ions meet the incoming magnesium the water becomes supersaturated with dolomite, and the result is a short-lived dolomite band at the reaction front, which dissolves again once the local calcite is used up and fresh solution keeps arriving, so the dolomite zone migrates downstream with the calcite dissolution front.
 
-Wait until the Jupyter Lab Notebook server starts (~1 min) then double click on this `CalciteDolomite_pycte` tutorial notebook.
-
-More information on Jupyter Notebooks: [Jupyter Documentation](https://jupyter.readthedocs.io/en/latest/index.html)
-
-## Run xGEMS locally on your computer
-
-Run Jupyter Notebooks examples/tutorials on jupyter notebook/lab running locally on your computer. First checkout this repository or simply click on code download zip. 
-
-### Install xgems
-
-For this you first need to have [Miniforge](https://github.com/conda-forge/miniforge/releases) or [Miniconda](https://conda.io/miniconda.html) installed (follow the instructions on their websites).
-
-In the Linux/MacOS terminal or Windows miniconda/miniforge command prompt or terminal change to the directory jupyter (that you cloned from this repository) and execute the following commands: 
-
-```
-conda env create -f environment.yml
-conda activate xgems
-``` 
-First command will create the `xgems` conda environment congaing all the necessary libraries to run xGEMS and associated codes. The second command will activate the environment and your terminal line should show `xgems`.
-
-### Start jupyter lab
-
-To start jupyter lab in your terminal/command prompt navigate to the desired folder (preferably where you have the notebook files) and execute:
-
-```
-jupyter lab
-``` 
-
-## pycte - GEMS examples
+# References
+V. J. Azad, C. Li, C. Verba, J.H. Ideker, and O. Burkan Isgor (2016). A COMSOL–GEMS interface for modeling coupled reactive-transport geochemical processes. Computers & Geosciences, 92:79–89, July 2016. ISSN 0098-3004. doi:10.1016/j.cageo.2016.04.002. URL https://www.sciencedirect.com/science/article/pii/S0098300416300942
+G. Kosakowski and N. Watanabe (2014) OpenGeoSys-Gem: a numerical tool for calculating geochemical and porosity changes in saturated and partially saturated media Phys. Chem. Earth, Parts A/B/C, 70 (2014), pp. 138-149
 
  
