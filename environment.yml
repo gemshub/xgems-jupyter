@@ -2,7 +2,7 @@ name: xgems
 channels:
   - conda-forge
 dependencies:
-  - python=3.10
+  - python=3.12
   - numpy
   - scipy
   - xgems=2.1.1
@@ -10,3 +10,5 @@ dependencies:
   - matplotlib
   - openpyxl
   - jupyter
+  - pip:
+    - pycte==0.1.4
