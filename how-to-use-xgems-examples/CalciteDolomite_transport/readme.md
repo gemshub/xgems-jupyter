@@ -4,6 +4,12 @@ Reactive transport involves the coupled movement of dissolved chemical species t
 
 The setting is a porous column of crushed calcite that receives a steady inflow of dilute magnesium chloride solution; because this water is undersaturated with respect to calcite, the mineral dissolves at the advancing front and releases calcium and carbonate into the pore water. Where those ions meet the incoming magnesium the water becomes supersaturated with dolomite, and the result is a short-lived dolomite band at the reaction front, which dissolves again once the local calcite is used up and fresh solution keeps arriving, so the dolomite zone migrates downstream with the calcite dissolution front.
 
+# Files description:
+- CalciteDolomite_GEMS.ipynb: Jupyter notebook containing the example;
+- icNative.txt : file with the geometry and the initial conditions;
+- hardcode_IC.py: Python script to prepare the icNative.txt;
+- calcite_gems.dat: results from OpenGeoSys-GEM model (backup, if OGS file disappears).
+
 # References
 
 https://github.com/AnatoleLafond/PYCTE/tree/main
