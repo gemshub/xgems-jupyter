@@ -1,4 +1,4 @@
-# This example requires the pycte interface installed (pip install pycte==1.4.0 or newer)
+# This example requires the pycte interface installed (pip install pycte==0.1.4 )
 
 Reactive transport involves the coupled movement of dissolved chemical species through porous media via advection and dispersion, alongside geochemical reactions such as mineral dissolution, precipitation, and aqueous speciation. These reactions continuously alter the chemical composition of the fluid and solid phases, while changes in fluid chemistry and mineralogy, in turn, influence subsequent transport and reaction processes.
 
