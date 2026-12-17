@@ -17,7 +17,7 @@ h=''
 for ii,hj in enumerate(header):
 	  h=h+hj+"\t"
       
-txt=h[:-2]	  
+txt=h[:-1]	  
 for i in range(0,ndivs):
 	x=x0
 	v=f'{(x+i*dx):.5f}'
